@@ -19,10 +19,6 @@
 
 <!-- Organization/Project Social Handles -->
 <p align="center">
-<!-- Telegram -->
-<a href="https://t.me/StabilityNexus">
-<img src="https://img.shields.io/badge/Telegram-black?style=flat&logo=telegram&logoColor=white&logoSize=auto&color=24A1DE" alt="Telegram Badge"/></a>
-&nbsp;&nbsp;
 <!-- X (formerly Twitter) -->
 <a href="https://x.com/aossie_org">
 <img src="https://img.shields.io/twitter/follow/aossie_org" alt="X (formerly Twitter) Badge"/></a>
@@ -111,7 +107,7 @@ See the [LICENSE](LICENSE) file for details.
 
 ## 💪 Thanks To All Contributors
 
-Thanks a lot for spending your time helping TODO grow.
+Thanks a lot for spending your time helping PythonScripts grow.
 
 [![Contributors](https://contrib.rocks/image?repo=AOSSIE-Org/PythonScripts)](https://github.com/AOSSIE-Org/PythonScripts/graphs/contributors)
 
